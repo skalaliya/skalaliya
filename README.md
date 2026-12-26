@@ -65,7 +65,13 @@ Plain-English questions answered from tested tables, with checked SQL and approv
 | [predictive-maintenance-mlops](https://github.com/skalaliya/predictive-maintenance-mlops) | Engine-life model that flags when it is out of its depth, on NASA simulator data | scikit-learn · MLflow · Prometheus |
 | [control-reperformance](https://github.com/skalaliya/control-reperformance) | Five purchasing controls tested on all 251,734 order lines of a real company's published log | Python · SQL |
 
-These are portfolio projects. Unless a README says otherwise, they use fictional companies with synthetic or public data, and each one states what has and hasn't been run in a live cloud environment.
+### Full-stack apps
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [workforce-time-attendance](https://github.com/skalaliya/workforce-time-attendance) | Staff time clock that keeps working offline, with an admin portal for timesheets and corrections | Next.js · TypeScript · Prisma |
+
+These are portfolio projects. Unless a README says otherwise, they use fictional companies with synthetic or public data.
 
 ## Professional work
 
