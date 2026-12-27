@@ -5,7 +5,7 @@
 
 I build agents that ask before they act, RAG that cites its sources, and pipelines that stop when the numbers are wrong. I bring 8+ years across AI and data engineering and industrial field operations (SLB, Baker Hughes).
 
-**Open to AI and data roles.** [LinkedIn](https://linkedin.com/in/samkalaliya) · [Email](mailto:skalaliya@gmail.com) · [Medium](https://medium.com/@skalaliya) · [Algorythmos](https://algorythmos.com)
+**Open to AI and data roles.** [LinkedIn](https://linkedin.com/in/samkalaliya) · [Email](mailto:skalaliya@gmail.com) · [Medium](https://medium.com/@skalaliya)
 
 ## Featured work
 
@@ -75,10 +75,7 @@ These are portfolio projects. Unless a README says otherwise, they use fictional
 
 ## Professional work
 
-Client code stays private.
-
-- **Clinical AI platform (Wassup):** technical lead. RAG and vector pipelines over governed clinical data, designed for multi-site use and compliance.
-- **[Algorythmos](https://algorythmos.com):** founder of an AI consultancy working on agentic automation, document intelligence, SQL analytics and MLOps.
+I lead the technical work on a clinical AI platform: RAG and vector pipelines over governed clinical data, designed for multi-site use and compliance. I also build agentic automation, document intelligence and MLOps for businesses. That code is private.
 
 ## Tools I work with
 
